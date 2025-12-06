@@ -1,4 +1,4 @@
-# 仅中行、招行、移动、联通
+# 仅中行、招行、移动、联通，qq
 HOST-SUFFIX,boc.cn,DIRECT
 HOST-SUFFIX,bankofchina.com,DIRECT
 HOST-SUFFIX,cmbchina.com,DIRECT
@@ -9,3 +9,7 @@ HOST-SUFFIX,cmcc.cn,DIRECT
 HOST-SUFFIX,10010.com,DIRECT
 HOST-SUFFIX,chinaunicom.com,DIRECT
 HOST-SUFFIX,wo.com.cn,DIRECT
+# 接收图片/语音/短视频专杀（别人发来的图秒加载）
+HOST-WILDCARD,*.cauenvac.click,DIRECT      # 通配所有 cauenvac.click 子域（最重要！）
+HOST-SUFFIX,qpic.cn,DIRECT                # 老图片存储还在用
+HOST-SUFFIX,gchat.qpic.cn,DIRECT          # 群聊图片常见域名
